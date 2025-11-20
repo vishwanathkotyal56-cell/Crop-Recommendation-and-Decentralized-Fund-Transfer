@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+sqlalchemy
+psycopg2-binary
+scikit-learn
+pandas
+numpy
+pillow
+pytesseract
+python-dotenv
+# Using tensorflow-cpu for lighter install if needed, or just standard tensorflow
+tensorflow

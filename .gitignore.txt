@@ -1,0 +1,82 @@
+# Python / FastAPI Backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+tmp/
+temp/
+cache/
+*.tmp
+*.bak
+
+# ML models
+models/
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.npz
+*.pkl
+*.joblib
+
+# ML datasets
+data/
+datasets/
+raw_data/
+training_data/
+*.csv
+*.xlsx
+*.jsonl
+
+# PDF & Image uploads
+uploads/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / Next.js frontend
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.pnp.js
+
+# Local dev files
+*.local
+*.cache
+*.swp
+
+# Docker configs
+Dockerfile~
+docker-compose.override.yml
+*.tar
+*.img
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
